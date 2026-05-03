@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Abstract digital futuristic landscape",
+      "imageUrl": "https://picsum.photos/seed/forest-tech/1920/1080",
+      "imageHint": "abstract nature"
+    },
+    {
+      "id": "project-1",
+      "description": "A screenshot or visual representation of the Interactive Portfolio project.",
+      "imageUrl": "/project-portfolio.png",
+      "imageHint": "A sleek dark mode portfolio interface with 3D elements"
+    },
+    {
+      "id": "project-2",
+      "description": "A dashboard screenshot of the PRISM Environmental Intelligence system.",
+      "imageUrl": "/project-prism.png",
+      "imageHint": "A high-tech data visualization dashboard with green accents"
+    },
+    {
+      "id": "project-3",
+      "description": "A security architecture diagram or interface for the PRISM-X agentic safety system.",
+      "imageUrl": "/project-prismx.png",
+      "imageHint": "A glowing network security diagram or command line interface"
+    },
+    {
+      "id": "about-visual",
+      "description": "A high-quality, cinematic portrait or conceptual tech visual for the about section.",
+      "imageUrl": "/about-portrait.png",
+      "imageHint": "A person working late night or a cinematic coding environment"
+    }
+  ]
+}

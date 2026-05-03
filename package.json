@@ -1,0 +1,11 @@
+{
+  "name": "portfolio-main-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix portfolio-main run dev",
+    "build": "npm --prefix portfolio-main run build",
+    "start": "npm --prefix portfolio-main run start",
+    "lint": "npm --prefix portfolio-main run lint",
+    "typecheck": "npm --prefix portfolio-main run typecheck"
+  }
+}
